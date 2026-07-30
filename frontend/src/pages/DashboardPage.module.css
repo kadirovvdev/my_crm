@@ -1,0 +1,56 @@
+.page { display: flex; flex-direction: column; gap: 24px; }
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 16px;
+}
+
+.chartsRow { display: flex; gap: 20px; flex-wrap: wrap; }
+.bottomRow  { display: flex; gap: 20px; flex-wrap: wrap; }
+
+.chartTitle {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 18px;
+  letter-spacing: -0.02em;
+}
+
+.activityList { display: flex; flex-direction: column; gap: 14px; }
+
+.activityItem { display: flex; align-items: flex-start; gap: 10px; }
+.activityIcon { font-size: 18px; flex-shrink: 0; margin-top: 1px; }
+.activityBody { display: flex; flex-direction: column; gap: 2px; }
+.activityTitle { font-size: 13px; font-weight: 500; color: var(--color-text-primary); }
+.activityMeta  { font-size: 12px; color: var(--color-text-muted); }
+
+.dealList { display: flex; flex-direction: column; gap: 12px; }
+.dealItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 12px;
+  background: var(--color-bg);
+  border-radius: var(--radius-md);
+  gap: 10px;
+}
+.dealInfo { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.dealTitle { font-size: 13px; font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.dealMeta  { font-size: 12px; color: var(--color-text-muted); }
+.dealValue { font-size: 14px; font-weight: 700; color: var(--color-primary); white-space: nowrap; }
+
+.alertBar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 16px;
+  background: var(--color-warning-light);
+  border: 1px solid #fde68a;
+  border-radius: var(--radius-md);
+  font-size: 14px;
+  color: #92400e;
+}
+
+@media (max-width: 1200px) { .statsGrid { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 700px)  { .statsGrid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 480px)  { .statsGrid { grid-template-columns: 1fr; } }
